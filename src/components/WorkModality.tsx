@@ -29,7 +29,7 @@ export function WorkModality() {
   return (
     <section
       id="como-trabajamos"
-      className="scroll-mt-16 border-b border-white/15 py-16 sm:py-24"
+      className="scroll-mt-16 border-b border-white/15 py-14 md:py-20"
     >
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div>

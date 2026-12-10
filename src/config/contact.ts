@@ -4,7 +4,7 @@
  */
 export const CONTACT_CONFIG = {
   whatsappNumber: 'WHATSAPP_NUMBER',
-  instagramHandle: 'INSTAGRAM_HANDLE',
+  instagramHandle: 'basetech.pc',
 } as const
 
 export function getWhatsAppUrl(message?: string): string {

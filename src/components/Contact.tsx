@@ -12,7 +12,7 @@ export function Contact() {
   const instagramHref = getInstagramUrl()
 
   return (
-    <section id="contacto" className="scroll-mt-16 py-16 sm:py-24">
+    <section id="contacto" className="scroll-mt-16 py-14 md:py-20">
       <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
         <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#A1A1AA]">
           CONTACTO DIRECTO
@@ -23,6 +23,9 @@ export function Contact() {
         <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#A1A1AA] sm:text-base">
           Escribinos por WhatsApp o Instagram con el modelo de tu PC o tu
           consulta y coordinamos diagnóstico y turno en taller.
+        </p>
+        <p className="mt-3 font-mono text-xs text-[#A1A1AA]">
+          Atención local con coordinación previa por WhatsApp.
         </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
