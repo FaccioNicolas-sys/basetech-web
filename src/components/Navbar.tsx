@@ -5,7 +5,7 @@ import { Logo } from './Logo'
 
 const NAV_LINKS = [
   { label: 'Servicios', href: '#servicios' },
-  { label: 'Proceso', href: '#proceso' },
+  { label: 'Modalidad', href: '#como-trabajamos' },
   { label: 'FAQ', href: '#faq' },
 ] as const
 
@@ -17,11 +17,11 @@ export function Navbar() {
   )
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0B0D10]/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 border-b border-white/15 bg-black/90 backdrop-blur-md">
+      <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#"
-          className="flex items-center gap-2.5 text-white transition-opacity hover:opacity-90"
+          className="flex items-center gap-2.5 text-white transition-opacity hover:opacity-85"
         >
           <Logo className="h-7 w-7 text-white" />
           <span className="font-heading text-lg font-semibold tracking-tight">
@@ -37,7 +37,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-[#9CA3AF] transition-colors hover:text-white"
+              className="text-sm text-[#A1A1AA] transition-colors hover:text-white"
             >
               {link.label}
             </a>
@@ -49,7 +49,7 @@ export function Navbar() {
             href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center rounded-md bg-white px-4 py-2 text-sm font-medium text-[#0B0D10] transition-colors hover:bg-white/90"
+            className="inline-flex items-center justify-center rounded-md bg-white px-4 py-2 text-sm font-medium text-black transition-colors hover:bg-white/90"
           >
             Consultar por WhatsApp
           </a>
@@ -58,7 +58,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-md border border-white/10 p-2 text-[#9CA3AF] transition-colors hover:text-white md:hidden"
+          className="inline-flex items-center justify-center rounded-md border border-white/15 p-2 text-[#A1A1AA] transition-colors hover:text-white md:hidden"
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'}
         >
@@ -67,27 +67,18 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-white/10 bg-[#0B0D10] px-4 py-4 md:hidden">
+        <div className="border-t border-white/15 bg-black px-4 py-4 md:hidden">
           <nav aria-label="Navegación móvil" className="flex flex-col gap-3">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="py-1.5 text-sm text-[#9CA3AF] transition-colors hover:text-white"
+                className="py-1.5 text-sm text-[#A1A1AA] transition-colors hover:text-white"
               >
                 {link.label}
               </a>
             ))}
-            <a
-              href={whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setMobileOpen(false)}
-              className="mt-2 inline-flex items-center justify-center rounded-md bg-white px-4 py-2.5 text-sm font-medium text-[#0B0D10] transition-colors hover:bg-white/90"
-            >
-              Consultar por WhatsApp
-            </a>
           </nav>
         </div>
       )}

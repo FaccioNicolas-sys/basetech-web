@@ -39,19 +39,19 @@ export function Faq() {
   return (
     <section
       id="faq"
-      className="scroll-mt-16 border-b border-white/10 py-16 sm:py-24"
+      className="scroll-mt-16 border-b border-white/15 py-16 sm:py-24"
     >
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#9CA3AF]">
+          <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#A1A1AA]">
             PREGUNTAS FRECUENTES
           </p>
-          <h2 className="mt-3 font-heading text-2xl font-semibold text-white sm:text-3xl">
+          <h2 className="mt-2 font-heading text-2xl font-semibold text-white sm:text-3xl">
             Dudas habituales
           </h2>
         </div>
 
-        <div className="mt-10 divide-y divide-white/10 rounded-lg border border-white/10 bg-[#181B20]">
+        <div className="mt-10 divide-y divide-white/15 border-y border-white/15">
           {FAQ_ITEMS.map((item, index) => {
             const isOpen = openIndex === index
             return (
@@ -60,20 +60,20 @@ export function Faq() {
                   type="button"
                   onClick={() => toggleItem(index)}
                   aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-white/[0.02]"
+                  className="flex w-full items-center justify-between gap-4 py-5 text-left transition-colors hover:text-white/90"
                 >
                   <span className="font-heading text-base font-medium text-white sm:text-lg">
                     {item.question}
                   </span>
                   <ChevronDown
-                    className={`h-4 w-4 shrink-0 text-[#9CA3AF] transition-transform duration-200 ${
+                    className={`h-4 w-4 shrink-0 text-[#A1A1AA] transition-transform duration-200 ${
                       isOpen ? 'rotate-180 text-white' : ''
                     }`}
                   />
                 </button>
 
                 {isOpen && (
-                  <div className="px-6 pb-5 text-sm leading-relaxed text-[#9CA3AF]">
+                  <div className="pb-5 pr-8 text-sm leading-relaxed text-[#A1A1AA]">
                     {item.answer}
                   </div>
                 )}

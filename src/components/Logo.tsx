@@ -17,9 +17,9 @@ export function Logo({ className = 'h-7 w-7' }: LogoProps) {
         width="30"
         height="30"
         rx="6"
-        fill="#0B0D10"
+        fill="#000000"
         stroke="currentColor"
-        strokeOpacity="0.2"
+        strokeOpacity="0.22"
         strokeWidth="1.5"
       />
       <path
